@@ -14,7 +14,7 @@ setup(
     description="Generate a complete FastAPI CRUD API from SQLAlchemy models",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/openclaw/crud-forge",
+    url="https://github.com/KyleBuildsAI/crud-forge-public",
     packages=find_packages(exclude=["tests", "tests.*"]),
     package_data={
         "": ["templates/*.j2"],

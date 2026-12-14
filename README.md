@@ -1,5 +1,9 @@
 # crud-forge
 
+AI-assisted prototype &middot; [Download source](https://github.com/KyleBuildsAI/crud-forge-public/archive/refs/heads/main.zip)
+
+Run the setup commands from the extracted project folder in a Python virtual environment.
+
 Point at your SQLAlchemy models and generate a complete FastAPI CRUD API with pagination, filtering, sorting, and OpenAPI docs.
 
 ## Installation
